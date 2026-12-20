@@ -30,9 +30,17 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+```python
+dictionary = {
+    "banana": 3,
+    "apple": 1,
+    "cherry": 2,
+    "date": 4
+}
+```
 
 ## Sample Output
+<img width="355" height="172" alt="749475845-4829c662-d3c6-4687-8b9a-3301e4acb81f" src="https://github.com/user-attachments/assets/e092395a-ae96-4af0-b7e4-e3a76b2feeba" />
 
 ## Result
-
+program has been executed successfully
